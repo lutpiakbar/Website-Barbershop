@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lutfi Barbershop (LB) - Layanan pangkas rambut premium dan grooming eksklusif untuk pria modern. Barber profesional, peralatan modern, dan kenyamanan mewah.">
+    <title>Lutfi Barbershop | Pangkas Rambut & Grooming Premium Pria Modern</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header" class="site-header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">L<span>B</span></span>
+                <span class="logo-subtext">LUTFI BARBERSHOP</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#layanan" class="nav-link">Layanan</a>
+                <a href="#galeri" class="nav-link">Galeri</a>
+                <a href="#testimoni" class="nav-link">Testimoni</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+                <a href="#kontak" class="btn btn-outline btn-nav-cta">Booking Sekarang</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (TERBARU: Ditambahkan Video Bulat di Sisi Kanan) -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container grid-hero">
+                <!-- Sisi Kiri: Teks & Tombol -->
+                <div class="hero-content fade-in-element">
+                    <span class="hero-badge">Luxury Grooming Experience</span>
+                    <h1 class="hero-title">Pangkas Rambut Premium untuk Pria Modern</h1>
+                    <p class="hero-subtitle">Rasakan pengalaman grooming eksklusif dengan barber profesional dan pelayanan terbaik.</p>
+                    <div class="hero-actions">
+                        <a href="#kontak" class="btn btn-primary">Booking Sekarang</a>
+                        <a href="#layanan" class="btn btn-secondary">Lihat Layanan</a>
+                    </div>
+                </div>
+                
+                <!-- Sisi Kanan: Elemen Video Lingkaran -->
+                <div class="hero-video-wrapper fade-in-element">
+                    <div class="circle-video-container">
+                        <!-- Ganti "video-barber.mp4" dengan file/tautan video asli Anda -->
+                        <video autoplay loop muted playsinline class="hero-circle-video">
+                            <source src="video.mp4" type="video/mp4">
+                            Browser Anda tidak mendukung tag video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            <a href="#tentang" class="scroll-indicator" aria-label="Scroll ke bagian Tentang Kami">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </section>
+
+        <!-- Tentang Kami (About Us) Section -->
+        <section id="tentang" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="section-subtitle">Tentang Kami</span>
+                    <h2 class="section-title">Kemewahan dalam Setiap Sentuhan</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text fade-in-element">
+                        <h3>Lutfi Barbershop</h3>
+                        <p>Didirikan dengan visi untuk mendefinisikan kembali standar ketampanan pria modern, Lutfi Barbershop (LB) memadukan teknik cukur klasik dengan tren gaya rambut kontemporer paling mutakhir.</p>
+                        <p>Kami percaya bahwa pangkas rambut bukan sekadar rutinitas, melainkan sebuah ritual perawatan diri yang menuntut detail sempurna dan kenyamanan maksimal. Di sini, Anda tidak hanya mendapatkan potongan rambut terbaik, tetapi juga pengalaman relaksasi premium.</p>
+                        <div class="about-signature">
+                            <span class="sig-name">Lutfi - Pendiri & Master Barber</span>
+                        </div>
+                    </div>
+                    <div class="about-image-wrapper fade-in-element">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=800&auto=format&fit=crop" alt="Lutfi Barbershop Interior" class="about-img">
+                    </div>
+                </div>
+
+                <!-- 3 Kartu Keunggulan -->
+                <div class="features-grid">
+                    <!-- Keunggulan 1 -->
+                    <div class="feature-card fade-in-element">
+                        <div class="feature-icon">
+                            <!-- SVG Scissors & Comb -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="6" cy="6" r="3"></circle>
+                                <circle cx="6" cy="18" r="3"></circle>
+                                <line x1="9.8" y1="8.2" x2="21" y2="19.4"></line>
+                                <line x1="9.8" y1="15.8" x2="21" y2="4.6"></line>
+                            </svg>
+                        </div>
+                        <h4>Barber Profesional</h4>
+                        <p>Tim penata rambut berpengalaman yang sangat teliti dan memahami struktur wajah untuk menghasilkan potongan rambut terbaik Anda.</p>
+                    </div>
+
+                    <!-- Keunggulan 2 -->
+                    <div class="feature-card fade-in-element">
+                        <div class="feature-icon">
+                            <!-- SVG Modern Razor / Clipper -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                <line x1="5" y1="6" x2="19" y2="6"></line>
+                                <line x1="5" y1="10" x2="19" y2="10"></line>
+                                <path d="M9 14h6"></path>
+                                <circle cx="12" cy="18" r="1"></circle>
+                            </svg>
+                        </div>
+                        <h4>Peralatan Modern</h4>
+                        <p>Menggunakan peralatan pangkas rambut higienis generasi terbaru dan produk penataan rambut premium berstandar internasional.</p>
+                    </div>
+
+                    <!-- Keunggulan 3 -->
+                    <div class="feature-card fade-in-element">
+                        <div class="feature-icon">
+                            <!-- SVG Crown/Premium -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7z"></path>
+                                <path d="M3 20h18"></path>
+                            </svg>
+                        </div>
+                        <h4>Pelayanan Premium</h4>
+                        <p>Rasakan suasana santai dengan kopi hangat, handuk hangat, pijatan kepala, dan ruang tunggu mewah yang ber-AC.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan (Services) Section -->
+        <section id="layanan" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="section-subtitle">Daftar Layanan</span>
+                    <h2 class="section-title">Menu Perawatan Eksklusif</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Layanan 1: Haircut Premium -->
+                    <div class="service-card fade-in-element">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="6" cy="6" r="3"></circle>
+                                <circle cx="6" cy="18" r="3"></circle>
+                                <line x1="9.8" y1="8.2" x2="21" y2="19.4"></line>
+                                <line x1="9.8" y1="15.8" x2="21" y2="4.6"></line>
+                            </svg>
+                        </div>
+                        <h4 class="service-name">Haircut Premium</h4>
+                        <p class="service-desc">Konsultasi gaya rambut, potong rambut dengan barber ahli, cuci rambut, pijatan kepala ringan, dan aplikasi pomade/tonic.</p>
+                        <div class="service-price">Rp 120.000</div>
+                    </div>
+
+                    <!-- Layanan 2: Hair Styling -->
+                    <div class="service-card fade-in-element">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-name">Hair Styling</h4>
+                        <p class="service-desc">Pencucian rambut profesional diikuti oleh blow-dry, pembentukan gaya rambut, dan produk penataan premium sesuai keinginan Anda.</p>
+                        <div class="service-price">Rp 75.000</div>
+                    </div>
+
+                    <!-- Layanan 3: Beard Trim -->
+                    <div class="service-card fade-in-element">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 3v12a6 6 0 0 0 12 0V3"></path>
+                                <line x1="9" y1="3" x2="9" y2="9"></line>
+                                <line x1="15" y1="3" x2="15" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h4 class="service-name">Beard Trim</h4>
+                        <p class="service-desc">Perapihan dan pembentukan kumis serta jenggot menggunakan trimmer modern dan pisau cukur steril, dilengkapi beard oil.</p>
+                        <div class="service-price">Rp 60.000</div>
+                    </div>
+
+                    <!-- Layanan 4: Hair Wash -->
+                    <div class="service-card fade-in-element">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-name">Hair Wash</h4>
+                        <p class="service-desc">Keramas menggunakan sampo dan kondisioner premium yang disesuaikan dengan jenis kulit kepala Anda, serta pijat kepala relaksasi.</p>
+                        <div class="service-price">Rp 40.000</div>
+                    </div>
+
+                    <!-- Layanan 5: Kids Haircut -->
+                    <div class="service-card fade-in-element">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-name">Kids Haircut</h4>
+                        <p class="service-desc">Potong rambut ramah anak untuk usia di bawah 12 tahun. Proses pangkas sabar, hati-hati, dan menyenangkan untuk buah hati Anda.</p>
+                        <div class="service-price">Rp 80.000</div>
+                    </div>
+
+                    <!-- Layanan 6: Paket Lengkap Grooming -->
+                    <div class="service-card fade-in-element">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-name">Paket Lengkap Grooming</h4>
+                        <p class="service-desc">Kombinasi layanan terbaik kami: Haircut Premium, Beard Trim, Hair Wash, masker wajah charcoal, dan handuk hangat relaksasi.</p>
+                        <div class="service-price">Rp 220.000</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri (Gallery) Section -->
+        <section id="galeri" class="gallery-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="section-subtitle">Galeri Inspirasi</span>
+                    <h2 class="section-title">Gaya Rambut Pria Terkini</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+               <div class="gallery-grid">
+    <!-- Foto 1: Classic Undercut -->
+    <div class="gallery-item fade-in-element">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=600&auto=format&fit=crop" alt="Hairstyle Undercut" class="gallery-img">
+        <div class="gallery-overlay">
+            <span class="gallery-category">Undercut</span>
+            <h4 class="gallery-item-title">Classic Undercut</h4>
+        </div>
+    </div>
+
+    <!-- Foto 2: High Skin Fade -->
+    <div class="gallery-item fade-in-element">
+        <img src="https://images.unsplash.com/photo-1512864084360-7c0c4d0a0845?q=80&w=600&auto=format&fit=crop" alt="Hairstyle Fade" class="gallery-img">
+        <div class="gallery-overlay">
+            <span class="gallery-category">Fade</span>
+            <h4 class="gallery-item-title">High Skin Fade</h4>
+        </div>
+    </div>
+
+    <!-- Foto 3: Modern Pompadour -->
+    <div class="gallery-item fade-in-element">
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=600&auto=format&fit=crop" alt="Hairstyle Pompadour" class="gallery-img">
+        <div class="gallery-overlay">
+            <span class="gallery-category">Pompadour</span>
+            <h4 class="gallery-item-title">Modern Pompadour</h4>
+        </div>
+    </div>
+
+    <!-- Foto 4: Textured Buzz Cut -->
+    <div class="gallery-item fade-in-element">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=600&auto=format&fit=crop" alt="Hairstyle Buzzcut" class="gallery-img">
+        <div class="gallery-overlay">
+            <span class="gallery-category">Buzz Cut</span>
+            <h4 class="gallery-item-title">Textured Buzz Cut</h4>
+        </div>
+    </div>
+
+    <!-- Foto 5 (DIPERBAIKI: Menggunakan model lain dari Pexels yang aktif) -->
+    <div class="gallery-item fade-in-element">
+        <img src="https://images.pexels.com/photos/3993311/pexels-photo-3993311.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hairstyle Quiff" class="gallery-img">
+        <div class="gallery-overlay">
+            <span class="gallery-category">Quiff</span>
+            <h4 class="gallery-item-title">Textured Quiff</h4>
+        </div>
+    </div>
+
+    <!-- Foto 6: Beard & Hair Combo -->
+    <div class="gallery-item fade-in-element">
+        <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?q=80&w=600&auto=format&fit=crop" alt="Beard Combo" class="gallery-img">
+        <div class="gallery-overlay">
+            <span class="gallery-category">Beard Design</span>
+            <h4 class="gallery-item-title">Beard & Hair Combo</h4>
+        </div>
+    </div>
+</div>
+
+        <!-- Testimoni (Testimonials) Section -->
+        <section id="testimoni" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="section-subtitle">Ulasan Pelanggan</span>
+                    <h2 class="section-title">Apa Kata Mereka?</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimoni 1 -->
+                    <div class="testimonial-card fade-in-element">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Pelayanan sangat memuaskan, barber-nya sangat detail saat memotong rambut saya. Tempatnya sangat bersih dan nyaman. Kopi gratisnya enak!"</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" alt="Budi Santoso" class="client-avatar">
+                            <div>
+                                <h5 class="client-name">FIKRI DZAKI</h5>
+                                <span class="client-role">Wiraswasta</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 2 -->
+                    <div class="testimonial-card fade-in-element">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Grooming paket lengkap di sini luar biasa. Pijatan kepala saat hair wash sangat rileks dan handuk hangatnya menenangkan. Sangat direkomendasikan!"</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" alt="Andi Pratama" class="client-avatar">
+                            <div>
+                                <h5 class="client-name">NUHLAN FAOJI</h5>
+                                <span class="client-role">Karyawan Swasta</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 3 -->
+                    <div class="testimonial-card fade-in-element">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Potongan skin fade paling rapi yang pernah saya dapatkan. Pelayanan premium dengan harga yang sangat sepadan. Barber-nya sangat ramah."</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=150&auto=format&fit=crop" alt="Rizky Maulana" class="client-avatar">
+                            <div>
+                                <h5 class="client-name">MARVEL MAKTEO</h5>
+                                <span class="client-role">Eksekutif Muda</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-bg-overlay"></div>
+            <div class="container cta-container fade-in-element">
+                <h2>Siap Tampil Lebih Percaya Diri?</h2>
+                <p>Booking sekarang dan dapatkan pengalaman pangkas rambut premium.</p>
+                <a href="https://wa.me/6281234567890?text=Halo%20Lutfi%20Barbershop%2C%20saya%20ingin%20melakukan%20booking%20layanan%20grooming." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; vertical-align: middle;">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    Booking via WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- Kontak (Contact) Section -->
+        <section id="kontak" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="section-subtitle">Hubungi Kami</span>
+                    <h2 class="section-title">Lokasi & Jadwal Booking</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Informasi Kontak -->
+                    <div class="contact-info fade-in-element">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5>Alamat Fisik</h5>
+                                <p>Jl. Kemang Raya No. 45, Bangka, Mampang Prapatan, Jakarta Selatan, 12730</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5>Nomor WhatsApp</h5>
+                                <p>+62 897-3899-544</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5>Instagram</h5>
+                                <p>@lutpiakbr</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5>Jam Operasional</h5>
+                                <p>Setiap Hari: 09:00 - 21:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Sederhana -->
+                    <div class="contact-form-container fade-in-element">
+                        <form id="bookingForm" class="booking-form" novalidate>
+                            <div class="form-title-wrapper">
+                                <h4>Form Booking Online</h4>
+                                <p>Isi formulir berikut untuk mempermudah proses booking Anda.</p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="inputNama">Nama Lengkap *</label>
+                                <input type="text" id="inputNama" class="form-control" placeholder="Contoh: Budi Santoso" required>
+                                <span class="error-feedback" id="namaError">Nama lengkap wajib diisi</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputHP">Nomor HP (WhatsApp) *</label>
+                                <input type="tel" id="inputHP" class="form-control" placeholder="Contoh: 081234567890" required>
+                                <span class="error-feedback" id="hpError">Nomor HP valid wajib diisi (minimal 9 digit)</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="selectLayanan">Layanan Yang Diinginkan *</label>
+                                <select id="selectLayanan" class="form-control" required>
+                                    <option value="" disabled selected>-- Pilih Layanan --</option>
+                                    <option value="Haircut Premium (Rp 120.000)">Haircut Premium (Rp 120.000)</option>
+                                    <option value="Hair Styling (Rp 75.000)">Hair Styling (Rp 75.000)</option>
+                                    <option value="Beard Trim (Rp 60.000)">Beard Trim (Rp 60.000)</option>
+                                    <option value="Hair Wash (Rp 40.000)">Hair Wash (Rp 40.000)</option>
+                                    <option value="Kids Haircut (Rp 80.000)">Kids Haircut (Rp 80.000)</option>
+                                    <option value="Paket Lengkap Grooming (Rp 220.000)">Paket Lengkap Grooming (Rp 220.000)</option>
+                                </select>
+                                <span class="error-feedback" id="layananError">Silakan pilih salah satu layanan</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inputPesan">Catatan Tambahan / Jadwal Booking *</label>
+                                <textarea id="inputPesan" class="form-control" rows="4" placeholder="Contoh: Booking untuk hari Sabtu jam 14.00, mau potong undercut" required></textarea>
+                                <span class="error-feedback" id="pesanError">Catatan atau jam booking wajib diisi</span>
+                            </div>
+
+                            <button type="submit" id="btnSubmitBooking" class="btn btn-primary btn-block">Kirim via WhatsApp</button>
+                            
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <a href="#home" class="logo">
+                    <span class="logo-text">L<span>B</span></span>
+                    <span class="logo-subtext">LUTFI BARBERSHOP</span>
+                </a>
+                <p>Destinasi perawatan diri utama bagi pria modern yang menghargai ketelitian, estetika mewah, dan pelayanan eksklusif terbaik.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#layanan">Layanan</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#testimoni">Testimoni</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-hours">
+                <h5>Jam Buka</h5>
+                <p>Senin - Minggu<br>09:00 - 21:00 WIB</p>
+                <p class="appointment-text">* Disarankan untuk melakukan booking terlebih dahulu demi menghindari antrean panjang.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; <span class="rgb-text">PROJECT UAS LUTPI GANTENG BANGET 2026 OTW SUKSES</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
